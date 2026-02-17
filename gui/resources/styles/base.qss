@@ -1,0 +1,8 @@
+* { font-family: "Segoe UI", "Inter", sans-serif; }
+QWidget { background: @neutral-850; color: @text-primary; }
+QLabel  { color: #e9e9ea; }
+
+QLineEdit::selection {
+    background-color: @orange-accent;
+    color: @text-primary;
+}

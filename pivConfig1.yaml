@@ -1,0 +1,9 @@
+Light:
+  winsize: 32
+  searchsize: 38
+  overlap: 16
+  dt: 0.4
+  threshold: 1.05
+  max_iter: 2
+  kernel_size: 2
+  step: 1

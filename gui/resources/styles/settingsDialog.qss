@@ -1,0 +1,143 @@
+#SettingsDialog {
+    background-color: @neutral-750;
+    border-radius: 12px;
+    border: 1px solid @neutral-700;
+}
+
+#SettingsDialogTitleBar {
+    background: @orange-accent;
+}
+
+#SettingsDialogTitle {
+    background-color: transparent;
+    font-size: 18px;
+    font-weight: 700;
+    color: @text-primary;
+    padding: 0;
+    margin: 0;
+}
+
+#SettingsDialogPresetCombo {
+    background-color: @neutral-700;
+    border: 1px solid @neutral-600;
+    border-radius: 6px;
+    padding: 4px 8px;
+    padding-right: 24px;
+    color: @text-primary;
+}
+#SettingsDialogPresetCombo:hover {
+    background-color: @neutral-700;
+    border-color: @orange-main;
+}
+#SettingsDialogPresetCombo:focus {
+    border-color: @orange-main;
+}
+
+#SettingsDialogPresetCombo::drop-down {
+    border: none;
+    background: transparent;
+    width: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+#SettingsDialogPresetCombo::down-arrow {
+    image: url(:/icons/down.svg);
+    width: 14px;
+    height: 14px;
+    margin-right: 4px;
+}
+
+
+#SettingsDialogLabel {
+    min-width: 150px;
+    font-size: 13px;
+    font-weight: 500;
+    background-color:transparent;
+    color: @text-secondary;
+}
+
+#SettingsDialogInput {
+    background-color: @neutral-700;
+    min-width: 260px;
+    border-radius: 6px;
+    border: 1px solid @neutral-600;
+    padding: 4px 8px;
+    color: @text-primary;
+}
+
+QLineEdit#SettingsDialogInput::selection {
+    background-color: @orange-accent;
+    color: @text-primary;
+}
+
+#SettingsDialogInput:focus {
+    border-color: @orange-main;
+}
+
+#SettingsDialogCloseButton {
+    background: transparent;
+    border: none;
+    padding: 2px;
+}
+#SettingsDialogCloseButton:hover {
+    background: @close-hover;
+}
+#SettingsDialogCloseButton:pressed {
+    background: @close-pressed;
+}
+
+#SettingsDialogSavePreset,
+#SettingsDialogCancel,
+#SettingsDialogApply {
+    min-width: 66px;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+
+#SettingsDialogSavePreset {
+    background-color: transparent;
+    border: 1px solid @orange-main;
+    color: @orange-main;
+}
+#SettingsDialogSavePreset:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: @orange-hover;
+    color: @orange-hover;
+}
+#SettingsDialogSavePreset:pressed {
+    background: rgba(255,255,255,0.10);
+    border-color: @orange-pressed;
+    color: @orange-pressed;
+}
+
+#SettingsDialogApply {
+    background: @orange-main;
+    color: @text-muted;
+}
+#SettingsDialogApply:hover {
+    background: @orange-hover;
+    border-color: @orange-hover;
+    color: @text-primary;
+}
+#SettingsDialogApply:pressed {
+    background: @orange-pressed;
+    border-color: @orange-pressed;
+    color: @text-primary;
+}
+
+#SettingsDialogCancel {
+    background-color: transparent;
+    border: 1px solid @neutral-600;
+    color: @text-muted;
+}
+#SettingsDialogCancel:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: @neutral-100;
+    color: @text-primary;
+}
+#SettingsDialogCancel:pressed {
+    background: rgba(255,255,255,0.10);
+    border-color: @neutral-100;
+    color: @text-primary;
+}

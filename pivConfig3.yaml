@@ -1,0 +1,9 @@
+Detailed:
+  winsize: 8
+  searchsize: 10
+  overlap: 4
+  dt: 0.2
+  threshold: 1.05
+  max_iter: 5
+  kernel_size: 2
+  step: 2

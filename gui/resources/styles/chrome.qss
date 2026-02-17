@@ -1,0 +1,48 @@
+#OuterFrame { 
+    border: 1px solid @light-brown;  
+}
+
+#AppFrame {
+    background: @neutral-850;
+}
+
+#TitleBar {
+    background: @orange-accent;
+}
+
+#Logo {
+    background: transparent;
+}
+
+#AppStatusBar {
+    background: @neutral-800;
+    color: @text-primary;
+}
+
+#AppStatusBar QLabel#StatusText {
+    background: @neutral-800;
+    color: @text-primary;
+    padding-left: 6px;     /* optional */
+    padding-bottom: 2px;
+}
+
+#AppStatusBar {
+    background: @transparent;
+}
+
+#AppStatusBar > #GripIcon {
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+}
+
+/* Menubar + Menus */
+QMenuBar { background: @neutral-800; border: 0; }
+QMenuBar::item { padding: 6px 10px; }
+QMenuBar::item:selected { background: @neutral-750; }
+
+QMenu { background: @neutral-800; color: @text-primary; border: 1px solid @neutral-700; }
+QMenu::item { padding: 6px 12px; }
+QMenu::item:selected { background: @neutral-750; }
+QMenu::separator { height: 1px; background: neutral-700; margin: 4px 10px; }

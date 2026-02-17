@@ -1,0 +1,82 @@
+/* Upload buttons */
+QToolButton {
+    background: transparent;
+    border: none;
+    color: @text-primary;
+    padding: 4px 6px;
+}
+QToolButton:hover { background: @neutral-750; border-radius: 4px; }
+
+/* Title buttons */
+QToolButton#Min,
+QToolButton#Max,
+QToolButton#Close {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 0;
+    margin: 0;
+}
+
+QToolButton#Min:hover,
+QToolButton#Max:hover {
+    background: @titlebtn-hover;
+    border-radius: 0;
+}
+QToolButton#Min:pressed,
+QToolButton#Max:pressed {
+    background: @titlebtn-pressed;
+}
+
+QToolButton#Close:hover {
+    background: @close-hover;
+    border-radius: 0;
+}
+QToolButton#Close:pressed {
+    background: @close-pressed;
+}
+
+/* Video buttons */
+#UploadButton,
+#RoiButton,
+#ExportButton,
+#SettingsButton,
+#PrimaryUploadButton {
+    background: @orange-main;
+    color: @text-muted;
+    border: 1px solid @orange-accent;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-weight: 500;
+}
+#UploadButton:hover,
+#RoiButton:hover,
+#ExportButton:hover,
+#SettingsButton:hover,
+#ControlBarUploadButton:hover {
+    background: @orange-hover;
+    border-color: @orange-hover;
+}
+#UploadButton:pressed,
+#RoiButton:pressed,
+#ExportButton:pressed,
+#SettingsButton:pressed,
+#ControlBarUploadButton:pressed {
+    background: @orange-pressed;
+    border-color: @orange-pressed;
+}
+#UploadButton:disabled,
+#RoiButton:disabled,
+#ExportButton:disabled,
+#SettingsButton:disabled,
+#ControlBarUploadButton:disabled {
+    background: @neutral-600;
+    border-color: @neutral-600;
+    color: @text-disabled;
+}
+
+#RoiButton:checked {
+    background: @orange-hover;
+    border-color: @orange-main;
+    color: @text-primary; 
+}

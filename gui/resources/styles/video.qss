@@ -1,0 +1,21 @@
+#VideoPlayer {
+    background: @neutral-850;
+    border: 0.5px solid @brown;
+    border-radius: 4px;
+}
+
+#VideoPlayer QLabel#VideoSurface { background: @neutral-900; }
+
+#ControlsBar { background: @neutral-800; border-top: 1px solid @neutral-700; }
+
+/* Sliders */
+QSlider::groove:horizontal { height: 4px; background: @neutral-750; border-radius: 2px; }
+QSlider::sub-page:horizontal { background: @orange-accent; border-radius: 2px; }
+QSlider::handle:horizontal { width: 12px; height: 12px; margin: -5px 0; background: @neutral-100; border: 1px solid @neutral-600; border-radius: 6px; }
+
+QSlider::groove:vertical { width: 4px; background: @neutral-750; border-radius: 2px; }
+QSlider::sub-page:vertical { background: @orange-accent; border-radius: 2px; }
+QSlider::handle:vertical { width: 12px; height: 12px; margin: 0 -5px; background: @neutral-100; border: 1px solid @neutral-600; border-radius: 6px; }
+
+/* Tooltips */
+QToolTip { background: @neutral-800; color: @text-primary; border: 1px solid @neutral-700; }

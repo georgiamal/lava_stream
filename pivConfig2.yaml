@@ -1,0 +1,9 @@
+Balanced:
+  winsize: 16
+  searchsize: 16
+  overlap: 8
+  dt: 0.5
+  threshold: 1.05
+  max_iter: 3
+  kernel_size: 3
+  step: 2

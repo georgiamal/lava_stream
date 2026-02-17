@@ -1,0 +1,34 @@
+#BaseDialog {
+    background-color: @neutral-750;
+    border-radius: 12px;
+    border: 1px solid @neutral-700;
+}
+
+#BaseDialogTitleBar {
+    background: @orange-accent;
+}
+
+#BaseDialogTitle {
+    background-color: transparent;
+    font-size: 18px;
+    font-weight: 700;
+    color: @text-primary;
+}
+
+QToolButton#BaseDialogCloseButton {
+    background: @orange-accent;
+    background-color: @orange-accent;
+    border: none;
+    padding: 2px;
+    border-radius: 6px;
+}
+
+QToolButton#BaseDialogCloseButton:hover {
+    background: @close-hover;
+    background-color: @close-hover;
+}
+
+QToolButton#BaseDialogCloseButton:pressed {
+    background: @close-pressed;
+    background-color: @close-pressed;
+}
